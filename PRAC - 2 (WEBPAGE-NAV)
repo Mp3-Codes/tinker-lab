@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Educational Website</title>
+</head>
+
+<body>
+
+<nav>
+    <a href="#home">Home</a> |
+    <a href="#courses">Courses</a> |
+    <a href="#faculty">Faculty</a> |
+    <a href="#contact">Contact</a> |
+    <a href="#portfolio">Portfolio</a>
+</nav>
+
+<hr>
+
+<section id="home">
+    <h1>Empowering Minds, Shaping Futures.</h1>
+
+    <p>
+        Welcome to our educational platform, where learning meets opportunity.
+        We are committed to providing quality education, developing essential
+        skills, and inspiring students to achieve their goals.
+    </p>
+
+    <p>
+        Learn today, grow tomorrow, and build a brighter future.
+    </p>
+</section>
+
+<hr>
+
+<section id="courses">
+    <h2>Courses</h2>
+
+    <p>
+        Explore our carefully designed courses to develop knowledge,
+        practical skills, and confidence for academic and professional success.
+    </p>
+
+    <h3>Web Development</h3>
+    <p>
+        Learn HTML, CSS, JavaScript, and modern web development techniques
+        to create attractive and responsive websites.
+    </p>
+
+    <h3>Programming</h3>
+    <p>
+        Build strong programming fundamentals and improve your problem-solving
+        skills using popular programming languages.
+    </p>
+
+    <h3>Data Science</h3>
+    <p>
+        Learn data analysis, data visualization, statistics, and the basics
+        of machine learning.
+    </p>
+
+    <h3>Communication Skills</h3>
+    <p>
+        Improve your speaking, writing, presentation, teamwork, and
+        professional communication skills.
+    </p>
+</section>
+
+<hr>
+
+<section id="faculty">
+    <h2>Faculty</h2>
+
+    <p>
+        Our faculty members are dedicated educators who guide students through
+        their learning journey with knowledge, experience, and personal support.
+    </p>
+
+    <h3>Experienced Educators</h3>
+    <p>
+        Learn from teachers with strong academic backgrounds and practical
+        experience in their respective fields.
+    </p>
+
+    <h3>Student Support</h3>
+    <p>
+        Get guidance, feedback, and encouragement to overcome challenges
+        and improve your academic performance.
+    </p>
+
+    <h3>Practical Learning</h3>
+    <p>
+        Our teaching approach focuses on projects, activities, and
+        real-world examples to make learning meaningful.
+    </p>
+</section>
+
+<hr>
+
+<section id="contact">
+    <h2>Contact</h2>
+
+    <p>
+        Have a question or want to learn more about our courses?
+        We would be happy to hear from you.
+    </p>
+
+    <p><strong>Email:</strong> info@example.com</p>
+    <p><strong>Phone:</strong> +91 00000 00000</p>
+    <p><strong>Address:</strong> Your Educational Institute, Your City, India</p>
+
+    <p>
+        Contact us for course information, admissions, academic guidance,
+        and other educational enquiries.
+    </p>
+</section>
+
+<hr>
+
+<section id="portfolio">
+    <h2>Portfolio</h2>
+
+    <p>
+        Take a look at some of the projects, achievements, and learning
+        activities completed by our students.
+    </p>
+
+    <h3>Student Projects</h3>
+    <p>
+        Innovative academic and practical projects developed by students
+        using their skills and creativity.
+    </p>
+
+    <h3>Achievements</h3>
+    <p>
+        Celebrating student achievements, competitions, certifications,
+        and academic milestones.
+    </p>
+
+    <h3>Learning Activities</h3>
+    <p>
+        Workshops, presentations, group activities, and hands-on learning
+        experiences that encourage creativity and collaboration.
+    </p>
+</section>
+
+<hr>
+
+<footer>
+    <p>&copy; 2026 Educational Website. All rights reserved.</p>
+    <p>Learn. Grow. Achieve.</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduPlatform | Aayush Srivastava</title>
+
+    <!-- INTERNAL CSS -->
+    <style>
+        /* Basic Reset */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #0d1117;
+            color: #c9d1d9;
+            line-height: 1.6;
+        }
+
+        /* Flexbox Header & Navigation */
+        header {
+            background-color: #161b22;
+            color: #ffffff;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid #30363d;
+        }
+
+        .logo {
+            font-size: 20px;
+            font-weight: bold;
+            color: #58a6ff;
+        }
+
+        nav {
+            display: flex;
+            gap: 20px;
+        }
+
+        nav a {
+            color: #c9d1d9;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #58a6ff;
+        }
+
+        /* Main Layout Container */
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 0 15px;
+        }
+
+        /* Student ID Badge */
+        .student-badge {
+            background-color: #1f242d;
+            border: 1px solid #388bfd;
+            color: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .student-badge h3 {
+            color: #58a6ff;
+            font-size: 20px;
+            margin-bottom: 5px;
+        }
+
+        .student-badge p {
+            font-size: 14px;
+            color: #8b949e;
+            margin: 3px 0;
+        }
+
+        /* Card Component */
+        .card {
+            background-color: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 8px;
+            padding: 25px;
+            margin-bottom: 25px;
+        }
+
+        /* Hero / Home Section */
+        .hero {
+            text-align: center;
+        }
+
+        .hero h2 {
+            border-bottom: none;
+        }
+
+        .hero p {
+            margin-top: 10px;
+            color: #8b949e;
+        }
+
+        /* Headings */
+        h2 {
+            color: #f0f6fc;
+            margin-bottom: 12px;
+            border-bottom: 2px solid #58a6ff;
+            padding-bottom: 6px;
+            display: inline-block;
+        }
+
+        .section-desc {
+            margin-bottom: 20px;
+            color: #8b949e;
+        }
+
+        /* Flexbox Grid Container */
+        .grid-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        /* Grid Items */
+        .grid-item {
+            flex: 1 1 calc(50% - 20px);
+            background-color: #21262d;
+            padding: 18px;
+            border-radius: 6px;
+            border-left: 4px solid #58a6ff;
+        }
+
+        .grid-item h3 {
+            color: #f0f6fc;
+            margin-bottom: 8px;
+            font-size: 17px;
+        }
+
+        .grid-item p {
+            font-size: 14px;
+            color: #8b949e;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #161b22;
+            color: #8b949e;
+            font-size: 14px;
+            border-top: 1px solid #30363d;
+        }
+
+        footer p + p {
+            margin-top: 5px;
+            font-size: 12px;
+        }
+
+        /* Responsive Media Query for Mobile */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+                text-align: center;
+                padding: 15px;
+            }
+
+            nav {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+            }
+
+            .grid-item {
+                flex: 1 1 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Header & Flexbox Navigation -->
+<header>
+    <div class="logo">EduPlatform 🚀</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#faculty">Faculty</a>
+        <a href="#contact">Contact</a>
+        <a href="#portfolio">Portfolio</a>
+    </nav>
+</header>
+
+<div class="container">
+
+    <!-- Student Details Badge -->
+    <div class="student-badge">
+        <h3>AAYUSH SRIVASTAVA</h3>
+        <p><strong>PRN:</strong> 26070521100</p>
+        <p>SYMBIOSIS INSTITUTE OF TECHNOLOGY, NAGPUR - 440008</p>
+    </div>
+
+    <!-- Home Section -->
+    <section id="home" class="card hero">
+        <h2>Empowering Minds, Shaping Futures.</h2>
+        <p>
+            Welcome to our educational platform, where learning meets opportunity.
+            We are committed to providing quality education, developing essential
+            skills, and inspiring students to achieve their goals.
+        </p>
+        <p style="margin-top: 10px; font-weight: bold; color: #58a6ff;">
+            Learn today, grow tomorrow, and build a brighter future.
+        </p>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="card">
+        <h2>Courses</h2>
+        <p class="section-desc">
+            Explore our carefully designed courses to develop knowledge,
+            practical skills, and confidence for academic and professional success.
+        </p>
+        
+        <div class="grid-container">
+            <div class="grid-item">
+                <h3>💻 Web Development</h3>
+                <p>Learn HTML, CSS, JavaScript, and modern web development techniques to create attractive and responsive websites.</p>
+            </div>
+            <div class="grid-item">
+                <h3>⚡ Programming</h3>
+                <p>Build strong programming fundamentals and improve your problem-solving skills using popular programming languages.</p>
+            </div>
+            <div class="grid-item">
+                <h3>📊 Data Science</h3>
+                <p>Learn data analysis, data visualization, statistics, and the basics of machine learning.</p>
+            </div>
+            <div class="grid-item">
+                <h3>🗣️ Communication Skills</h3>
+                <p>Improve your speaking, writing, presentation, teamwork, and professional communication skills.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Faculty Section -->
+    <section id="faculty" class="card">
+        <h2>Faculty</h2>
+        <p class="section-desc">
+            Our faculty members are dedicated educators who guide students through
+            their learning journey with knowledge, experience, and personal support.
+        </p>
+
+        <div class="grid-container">
+            <div class="grid-item">
+                <h3>🎓 Experienced Educators</h3>
+                <p>Learn from teachers with strong academic backgrounds and practical experience in their respective fields.</p>
+            </div>
+            <div class="grid-item">
+                <h3>🤝 Student Support</h3>
+                <p>Get guidance, feedback, and encouragement to overcome challenges and improve your academic performance.</p>
+            </div>
+            <div class="grid-item">
+                <h3>🎯 Practical Learning</h3>
+                <p>Our teaching approach focuses on projects, activities, and real-world examples to make learning meaningful.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section (Includes Inline CSS) -->
+    <section id="contact" class="card">
+        <h2>Contact</h2>
+        <p style="color: #8b949e; margin-bottom: 15px;">
+            Have a question or want to learn more about our courses? We would be happy to hear from you.
+        </p>
+
+        <p style="margin: 8px 0;"><strong>Email:</strong> <span style="color: #58a6ff;">info@example.com</span></p>
+        <p style="margin: 8px 0;"><strong>Phone:</strong> <span style="color: #58a6ff;">+91 00000 00000</span></p>
+        <p style="margin: 8px 0;"><strong>Address:</strong> Your Educational Institute, Your City, India</p>
+
+        <p style="margin-top: 15px; font-size: 14px; color: #8b949e;">
+            Contact us for course information, admissions, academic guidance, and other educational enquiries.
+        </p>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="card">
+        <h2>Portfolio</h2>
+        <p class="section-desc">
+            Take a look at some of the projects, achievements, and learning
+            activities completed by our students.
+        </p>
+
+        <div class="grid-container">
+            <div class="grid-item">
+                <h3>🚀 Student Projects</h3>
+                <p>Innovative academic and practical projects developed by students using their skills and creativity.</p>
+            </div>
+            <div class="grid-item">
+                <h3>🏆 Achievements</h3>
+                <p>Celebrating student achievements, competitions, certifications, and academic milestones.</p>
+            </div>
+            <div class="grid-item">
+                <h3>💡 Learning Activities</h3>
+                <p>Workshops, presentations, group activities, and hands-on learning experiences that encourage creativity and collaboration.</p>
+            </div>
+        </div>
+    </section>
+
+</div>
+
+<!-- Footer -->
+<footer>
+    <p>&copy; 2026 Educational Website | Designed by Aayush Srivastava</p>
+    <p>Learn. Grow. Achieve.</p>
+</footer>
+
+</body>
+</html>

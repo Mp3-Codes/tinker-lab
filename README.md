@@ -1,2 +1,3 @@
 # tinker-lab
-Tinker Lab coursework and projects
+COURSE and PROJECT WORK of year 2026-27.            By : AAYUSH SRIVASTAVA 
+                                                    PRN: 26070521100
